@@ -1,6 +1,10 @@
-# 日常相冊 Little Moments
+# 拾日成冊 Collected Days
+
+拾起生活的片刻，把日子收藏成冊。
 
 一本可以真的「翻頁」的生活相冊網頁。把照片分門別類收進一本本相冊，用手指或滑鼠拖著紙頁翻閱，也能依年份、月曆回頭找某一天拍了什麼。
+
+<img src="icons/icon-180.png" width="96" alt="拾日成冊圖示">
 
 ![書架](docs/shelf.webp)
 
