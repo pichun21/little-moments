@@ -2,6 +2,10 @@
 
 拾起生活的片刻，把日子收藏成冊。
 
+**👉 立即使用：<https://pichun21.github.io/phoebe-portfolio/collected-days/>**
+
+> 正式版放在 [need to deco 個人網站](https://pichun21.github.io/phoebe-portfolio/tools.html)。這個專案保留原始碼，網址 `pichun21.github.io/little-moments/` 之後不再更新。
+
 一本可以真的「翻頁」的生活相冊網頁。把照片分門別類收進一本本相冊，用手指或滑鼠拖著紙頁翻閱，也能依年份、月曆回頭找某一天拍了什麼。
 
 <img src="icons/icon-180.png" width="96" alt="拾日成冊圖示">
